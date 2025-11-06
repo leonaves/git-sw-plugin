@@ -1,0 +1,35 @@
+{
+  "name": "git-sw-plugin",
+  "version": "1.0.0",
+  "description": "Interactive CLI tool to install git skip-worktree aliases and prompt info",
+  "main": "src/index.js",
+  "bin": {
+    "git-sw-plugin": "./bin/git-sw-plugin.js"
+  },
+  "scripts": {
+    "start": "node bin/git-sw-plugin.js"
+  },
+  "keywords": [
+    "git",
+    "skip-worktree",
+    "cli",
+    "prompt",
+    "shell",
+    "zsh",
+    "bash",
+    "terminal"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/git-sw-plugin.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "enquirer": "^2.4.1",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
